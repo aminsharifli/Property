@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Property</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div id="slider" class="slider">
+            <div class="menubar" id="menubar">
+                    <ul>
+                        <li><a href="">Home</a></li>
+                        <li><a href="">Properties</a></li>
+                        <li><a href="">Services</a></li>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Contact Us</a></li>
+                    </ul>
+                </div>
+            <nav>
+                <!-- Mobile nav -->
+                <div class="nav-container m-container">
+                    <h1>Property</h1>
+                    <i onclick="openmenu()" class="fa-solid fa-bars"></i>
+                </div>
+                <!-- Pd nav -->
+                 <div class="pc-nav-container container">
+                    <h1>Property</h1>
+                    <ul>
+                        <li><a href="" id="active">Home</a></li>
+                        <li><a href="">Properties</a></li>
+                        <li><a href="">Services</a></li>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Contact Us</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <!-- mobile search -->
+             <div class="m-search m-container">
+                <h1>Easiest way to find your dream home</h1>
+                <div class="m-searc-con">
+                    <input type="text" placeholder="Your ZIP code or City. e.g. New York">
+                    <button>Search</button>
+                </div>
+             </div>
+             <!-- pc search -->
+             <div class="m-search container search">
+                <h1>Easiest way to find your dream home</h1>
+                <div class="m-searc-con">
+                    <input type="text" placeholder="Your ZIP code or City. e.g. New York">
+                    <button>Search</button>
+                </div>
+             </div>
+        </div>
+    </header>
+    <main>
+        <!-- mobile homes -->
+         <div class="m-container m-home">
+            <h1>Popular Properties</h1>
+            <a href="">View all properties</a>
+            <div class="m-cards card" id="card"></div>
+            <hr>
+            <div class="btns">
+                <button onclick="prev()">Prev</button>
+                <div id="dots">
+                    <i class="dot active"></i>
+                    <i class="dot"></i>
+                    <i class="dot"></i>
+                    <i class="dot"></i>
+                    <i class="dot"></i>
+                    <i class="dot"></i>
+                    <i class="dot"></i>
+                    <i class="dot"></i>
+                    <i class="dot"></i>
+                </div>
+                <button onclick="next()">Next</button>
+            </div>
+         </div>
+         <!-- Pc homes-->
+          <div class="container p-home">
+            <div class="p-header-cards">
+                <h1>Popular Properties</h1>
+                <a href="">View all properties</a>
+            </div>
+            <div class="p-cards" id="Pcard"></div>
+            <hr>
+            <div class="p-btns">
+                <button>Prev</button>
+                <div class="circle">
+                    <i class="fa-solid fa-circle active"></i>
+                    <i class="fa-solid fa-circle"></i>
+                    <i class="fa-solid fa-circle"></i>
+                </div>
+                <button>Next</button>
+            </div>
+         </div>
+         <!-- Boxs -->
+        <div class="g-background">
+            <div class="boxs" id="boxs"></div>
+        </div> 
+        <!-- Mobile - Humans -->
+        <div class="m-container m-h">
+            <div class="m-info">
+                <h1>Customer Says</h1>
+                <button>Prev</button>
+                <button>Next</button>
+            </div>
+            <div class="m-humans">
+                <div class="m-human">
+                    <div class="persons"><img src="img/p1.jpg" alt=""></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h1>James Smith</h1>
+                    <h3>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.”</h3>
+                    <p>Designer, Co-founder</p>
+                </div>
+                <div class="circle">
+                        <i class="fa-solid fa-circle active"></i>
+                        <i class="fa-solid fa-circle"></i>
+                        <i class="fa-solid fa-circle"></i>
+                        <i class="fa-solid fa-circle"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Pc Humans -->
+        <div class="container p-h">
+            <div class="p-info">
+                <h1>Customer Says</h1>
+                <div class="btnn">
+                    <button>Prev</button>
+                    <button>Next</button>
+                </div>
+            </div>
+            <div class="p-humans" id="human"></div>
+            <div class="circle">
+                        <i class="fa-solid fa-circle active"></i>
+                        <i class="fa-solid fa-circle"></i>
+                </div>
+        </div>
+        <!-- Mobile info -->
+        <div class="information">
+            <div class="m-container m-i">
+                <div class="in">
+                    <h1>Let's find home that's perfect for you</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam enim pariatur similique debitis vel nisi qui reprehenderit.</p>
+                </div>
+                <div class="home-img"><img src="img/9.jpg" alt=""></div>
+                <div class="m-yazilar">
+                    <div class="m-yaz">
+                        <i class="fa-solid fa-house"></i>
+                        <div class="yazi">
+                            <h2>2M Properties</h2>
+                            <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</h4>
+                        </div>
+                    </div>
+                    <div class="m-yaz">
+                        <i class="fa-solid fa-user"></i>
+                        <div class="yazi">
+                            <h2>Top Rated Agents</h2>
+                            <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</h4>
+                        </div>
+                    </div>
+                    <div class="m-yaz">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div class="yazi">
+                            <h2>Legit Properties</h2>
+                            <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="m-numbers">
+                    <div class="m-num">
+                        <h2>3,298</h2>
+                        <p># of Buy Properties</p>
+                    </div>
+                    <div class="m-num">
+                        <h2>2,181</h2>
+                        <p># of Sell Properties</p>
+                    </div>
+                    <div class="m-num">
+                        <h2>9,316</h2>
+                        <p># of All Properties</p>
+                    </div>
+                    <div class="m-num">
+                        <h2>7,191</h2>
+                        <p># of Agents</p>
+                    </div>
+                </div>
+            </div>
+        <!-- Pc info -->
+         <div class="container p-i">
+                <div class="in">
+                    <h1>Let's find home that's perfect for you</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam enim pariatur similique debitis vel nisi qui reprehenderit.</p>
+                </div>
+                <div class="p-mexfi">
+                    <div class="p-yazilar">
+                        <div class="m-yaz">
+                            <i class="fa-solid fa-house"></i>
+                            <div class="yazi">
+                                <h2>2M Properties</h2>
+                                <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</h4>
+                            </div>
+                        </div>
+                        <div class="m-yaz">
+                            <i class="fa-solid fa-user"></i>
+                            <div class="yazi">
+                                <h2>Top Rated Agents</h2>
+                                <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</h4>
+                            </div>
+                        </div>
+                        <div class="m-yaz">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div class="yazi">
+                                <h2>Legit Properties</h2>
+                                <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-home-img"><img src="img/9.jpg" alt=""></div>
+                </div>
+                <div class="p-numbers">
+                    <div class="m-num">
+                        <h2>3,298</h2>
+                        <p># of Buy Properties</p>
+                    </div>
+                    <div class="m-num">
+                        <h2>2,181</h2>
+                        <p># of Sell Properties</p>
+                    </div>
+                    <div class="m-num">
+                        <h2>9,316</h2>
+                        <p># of All Properties</p>
+                    </div>
+                    <div class="m-num">
+                        <h2>7,191</h2>
+                        <p># of Agents</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Apply -->
+         <div class="apply">
+            <h1>Be a part of our growing real state agents</h1>
+            <a href="">Apply for Real Estate agent</a>
+         </div>
+        <!-- Mobil Agent Card -->
+        <div class="information">
+            <div class="m-a">
+                <div class="m-agent-text">
+                    <h1>Our Agents</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam enim pariatur similique debitis vel nisi qui reprehenderit totam? Quod maiores.</p>
+                </div>
+                <div class="all-agent-cards" id="aCard"></div>
+            </div>
+        </div>
+
+    </main>
+    <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-box">
+                    <h4>CONTACT</h4>
+                    <p id="p">43 Raymouth Rd. Baltemoer, London 3910</p>
+                    <a href="tel:+11234567890">+1(123)-456-7890</a>
+                    <a href="tel:+11234567890">+1(123)-456-7890</a>
+                    <a href="mailto:info@mydomain.com">info@mydomain.com</a>
+                </div>
+                <div class="footer-box">
+                    <h4>SOURCES</h4>
+                    <div class="footer-links">
+                        <div>
+                            <a href="#">About us</a>
+                            <a href="#">Services</a>
+                            <a href="#">Vision</a>
+                            <a href="#">Mission</a>
+                            <a href="#">Terms</a>
+                            <a href="#">Privacy</a>
+                        </div>
+                        <div>
+                            <a href="#">Partners</a>
+                            <a href="#">Business</a>
+                            <a href="#">Careers</a>
+                            <a href="#">Blog</a>
+                            <a href="#">FAQ</a>
+                            <a href="#">Creative</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-box">
+                    <h4>LINKS</h4>
+                    <a href="#">Our Vision</a>
+                    <a href="#">About us</a>
+                    <a href="#">Contact us</a>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fas fa-globe"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026. All Rights Reserved. — Designed with love by <a href="#">Untree.co</a></p>
+                <p>Distributed by <a href="#">themewagon</a></p>
+            </div>
+    </footer>
+    <script src="js/boxs.js"></script>
+    <script src="js/p-card-slider.js"></script>
+    <script src="js/m-card-slider.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

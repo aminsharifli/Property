@@ -85,6 +85,9 @@ nav{
     margin-bottom: 30px;
     font-weight: 600;
 }
+.m-search{
+    padding: 0 30px;
+}
 .m-searc-con {
     display: flex;
     justify-content: center;
